@@ -1,16 +1,20 @@
-# Kestrel Reach
+# kestrel-reach-makefun
 
 [![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/Rizkiakbar00010/kestrel-reach-makefun/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/Rizkiakbar00010/kestrel-reach-makefun/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
-A space exploration game: fly the survey ship **Kestrel** across an uncharted
-star map, scan for new worlds, dock to collect their cargo, and mind your fuel.
-Chart all seven worlds of the Reach to complete the survey.
+Fly the survey ship **Kestrel** across an uncharted star map: thrust and drift physics, fuel as the real decision, a scan pulse to reveal seven named worlds, docking to collect their cargo, and a log of every discovery. Chart all seven worlds of the Reach to complete the survey.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+Then open http://localhost:8080 in a desktop browser and play with keyboard and mouse. No network, no build step.
 
 ## Play
-
-Serve `game/` with any static server — `node serve.ts`, then open
-http://localhost:8080 — and play with keyboard and mouse in a desktop browser.
-No network, no build step.
 
 - **W / ↑** thrust · **A / D** turn · **S / ↓** brake · **E** scan for new sites
 - Fly slow near a site to dock and collect its cargo
@@ -29,3 +33,7 @@ renders of the game's own code.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mw7f5eck&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
